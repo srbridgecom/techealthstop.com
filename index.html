@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TecHealth Stop | IT Support, Hardware & Robotics Repair, Web Development — Las Vegas, NV</title>
+  <meta name="description" content="TecHealth Stop in Las Vegas, NV provides fast computer, laptop, desktop & robotics hardware repair, managed IT support, and custom website development." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              navy: '#060B19',
+              slate: '#0F172A',
+              card: '#131C31',
+              border: '#1E293B',
+              cyan: '#06B6D4',
+              teal: '#14B8A6',
+              glow: '#22D3EE',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-brand-navy text-slate-100 font-sans antialiased selection:bg-brand-cyan selection:text-brand-navy overflow-x-hidden">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-brand-navy/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-cyan to-brand-teal flex items-center justify-center shadow-lg shadow-brand-cyan/20 group-hover:scale-105 transition-transform">
+            <!-- Custom Pulse/Circuit SVG Icon -->
+            <svg class="w-6 h-6 text-brand-navy" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-7 4 14 3-7h4" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xl font-extrabold tracking-tight text-white">
+              Tec<span class="text-brand-cyan">Health</span> Stop
+            </span>
+            <span class="hidden sm:block text-[11px] font-mono uppercase tracking-widest text-slate-400">
+              Las Vegas • Hardware to Cloud
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Main Navigation">
+          <a href="#services" class="hover:text-brand-cyan transition-colors py-2">Services</a>
+          <a href="#pricing" class="hover:text-brand-cyan transition-colors py-2">Pricing &amp; Plans</a>
+          <a href="#why-us" class="hover:text-brand-cyan transition-colors py-2">Why TecHealth</a>
+          <a href="#estimator" class="hover:text-brand-cyan transition-colors py-2">Instant Quote</a>
+        </nav>
+
+        <!-- Desktop Action Button + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#estimator" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy font-semibold text-sm shadow-lg shadow-brand-cyan/20 hover:brightness-110 transition-all">
+            <span>Start Ticket / Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-3 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200 hover:text-brand-cyan focus:outline-none">
+            <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-brand-slate border-b border-slate-800 px-4 pt-3 pb-6 space-y-2">
+      <a href="#services" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-brand-cyan">Services</a>
+      <a href="#pricing" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-brand-cyan">Pricing &amp; Care Plans</a>
+      <a href="#why-us" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-brand-cyan">Why TecHealth Stop</a>
+      <a href="#estimator" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-brand-cyan">Quote &amp; Repair Estimator</a>
+      <div class="pt-2">
+        <a href="#estimator" class="block w-full text-center px-5 py-3.5 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy font-bold text-base">
+          Book Repair or Web Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+    <!-- Subtle Background Ambient Glows -->
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-brand-cyan/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-32 -right-24 w-96 h-96 bg-brand-teal/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Column: Copy & CTAs -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-900/90 border border-brand-cyan/30 text-brand-cyan text-xs sm:text-sm font-medium">
+            <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+            <span>Serving Las Vegas, Henderson &amp; Sunrise Manor • Same-Day Diagnostics</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+            Full-Stack Tech Health: From <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-teal">Circuit Boards</span> to <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal to-brand-cyan">Cloud Websites</span>.
+          </h1>
+
+          <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl">
+            One local Las Vegas engineering partner for rapid <strong class="text-white font-semibold">IT &amp; Tech Support</strong>, precision <strong class="text-white font-semibold">Computer, Laptop &amp; Robotics Hardware Repair</strong>, and high-converting <strong class="text-white font-semibold">Custom Website Development</strong>.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#estimator" onclick="presetEstimator('repair')" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy font-bold text-base shadow-xl shadow-brand-cyan/20 hover:brightness-110 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z" />
+              </svg>
+              <span>Book a Repair / Support</span>
+            </a>
+
+            <a href="#estimator" onclick="presetEstimator('web')" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-slate-900 border border-slate-700 hover:border-brand-cyan text-white font-semibold text-base transition-all">
+              <svg class="w-5 h-5 text-brand-cyan" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+              </svg>
+              <span>Request a Web Quote</span>
+            </a>
+          </div>
+
+          <!-- Trust Metrics Strip -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/90">
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-white">24 Hr</p>
+              <p class="text-xs sm:text-sm text-slate-400">Bench Diagnostic Turnaround</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-brand-cyan">99.9%</p>
+              <p class="text-xs sm:text-sm text-slate-400">Managed Client Uptime</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-white">100%</p>
+              <p class="text-xs sm:text-sm text-slate-400">Transparent Upfront Quotes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Hero Unsplash Image Showcase -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-cyan/10 bg-gradient-to-br from-slate-800 to-brand-navy">
+            <img
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1200&q=80"
+              alt="Modern dark tech diagnostics and development workstation"
+              class="w-full h-[360px] sm:h-[440px] object-cover object-center"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <!-- Offline / Fallback Graphic -->
+            <div class="hidden w-full h-[360px] sm:h-[440px] bg-gradient-to-br from-slate-900 via-brand-card to-brand-navy flex flex-col items-center justify-center p-8 text-center">
+              <svg class="w-16 h-16 text-brand-cyan mb-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+              </svg>
+              <p class="text-white font-bold text-lg">TecHealth Stop Diagnostics Lab</p>
+              <p class="text-slate-400 text-sm mt-1">Hardware • Robotics • Full-Stack Web</p>
+            </div>
+
+            <!-- Overlay Status Card -->
+            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-brand-navy/90 backdrop-blur-md border border-slate-700/80 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-brand-teal/20 border border-brand-teal/40 flex items-center justify-center text-brand-teal shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-brand-cyan">Bench Status: Open</p>
+                  <p class="text-sm font-semibold text-white">Walk-In &amp; On-Site Dispatch Ready</p>
+                </div>
+              </div>
+              <span class="hidden sm:inline-block px-3 py-1 rounded-lg bg-slate-800 text-xs font-mono text-slate-300 border border-slate-700">
+                techealthstop.com
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Core Service Pillars Section -->
+  <section id="services" class="py-20 bg-brand-slate/60 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-semibold">Core Capabilities</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+          Three Technical Disciplines Under One Roof
+        </h2>
+        <p class="text-slate-300 mt-4 text-base sm:text-lg">
+          Whether a motherboard needs micro-soldering, a robotics servo requires recalibration, or your business needs a fast modern website, we diagnose and build with precision.
+        </p>
+      </div>
+
+      <!-- 3 Service Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Pillar 1: IT & Tech Support -->
+        <article class="group rounded-2xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 overflow-hidden flex flex-col justify-between transition-all shadow-lg">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1597872203974-b082b955897d?auto=format&fit=crop&w=1200&q=80"
+                alt="Technician performing computer hardware and IT diagnostics"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-cyan-950 to-slate-900 flex items-center justify-center">
+                <span class="font-mono text-brand-cyan text-sm">IT &amp; TECH SUPPORT</span>
+              </div>
+              <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-navy/85 backdrop-blur-sm border border-slate-700 text-xs font-mono text-brand-cyan">
+                01 // IT &amp; HELP DESK
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7">
+              <h3 class="text-xl font-bold text-white group-hover:text-brand-cyan transition-colors">
+                IT &amp; On-Demand Tech Support
+              </h3>
+              <p class="text-slate-300 text-sm leading-relaxed mt-3">
+                Fast remote and on-site troubleshooting for Las Vegas homes and small offices. We eliminate downtime, secure networks, and recover critical data without confusing jargon.
+              </p>
+
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Virus, malware removal &amp; OS tune-ups</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Office Wi-Fi, mesh networking &amp; router hardening</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Cloud backups, email setup &amp; data migration</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+            <button type="button" onclick="openServiceModal('support')" class="w-full py-3 px-4 rounded-xl bg-slate-800/90 hover:bg-brand-cyan hover:text-brand-navy text-white font-semibold text-sm border border-slate-700 hover:border-brand-cyan transition-all">
+              View Support Specs &amp; SLA
+            </button>
+          </div>
+        </article>
+
+        <!-- Pillar 2: Computer, Laptop, Desktop & Robotics Hardware Repair -->
+        <article class="group rounded-2xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 overflow-hidden flex flex-col justify-between transition-all shadow-lg">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80"
+                alt="Robotics and precision electronic hardware engineering"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-teal-950 to-slate-900 flex items-center justify-center">
+                <span class="font-mono text-brand-teal text-sm">HARDWARE &amp; ROBOTICS</span>
+              </div>
+              <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-navy/85 backdrop-blur-sm border border-slate-700 text-xs font-mono text-brand-teal">
+                02 // HARDWARE &amp; ROBOTICS
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7">
+              <h3 class="text-xl font-bold text-white group-hover:text-brand-cyan transition-colors">
+                Computer, Laptop &amp; Robotics Repair
+              </h3>
+              <p class="text-slate-300 text-sm leading-relaxed mt-3">
+                Component-level diagnostics and mechanical repair for custom desktops, laptops, workstations, commercial service robots, and embedded microcontrollers.
+              </p>
+
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Laptop screens, batteries, charging ports &amp; boards</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Custom PC builds, GPU/thermal repasting &amp; SSD upgrades</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Robotics actuators, LiDAR sensors, wiring &amp; firmware</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+            <button type="button" onclick="openServiceModal('hardware')" class="w-full py-3 px-4 rounded-xl bg-slate-800/90 hover:bg-brand-cyan hover:text-brand-navy text-white font-semibold text-sm border border-slate-700 hover:border-brand-cyan transition-all">
+              View Bench Repair Capabilities
+            </button>
+          </div>
+        </article>
+
+        <!-- Pillar 3: Custom Website Development -->
+        <article class="group rounded-2xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 overflow-hidden flex flex-col justify-between transition-all shadow-lg">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                alt="Web developer coding a responsive modern website on a laptop"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-sky-950 to-slate-900 flex items-center justify-center">
+                <span class="font-mono text-sky-400 text-sm">CUSTOM WEB DEVELOPMENT</span>
+              </div>
+              <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-navy/85 backdrop-blur-sm border border-slate-700 text-xs font-mono text-sky-300">
+                03 // WEB ENGINEERING
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7">
+              <h3 class="text-xl font-bold text-white group-hover:text-brand-cyan transition-colors">
+                Custom Website Development
+              </h3>
+              <p class="text-slate-300 text-sm leading-relaxed mt-3">
+                Fast, mobile-first websites engineered to rank in local search and convert visitors into paying customers—plus ongoing security, speed, and health maintenance.
+              </p>
+
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Custom business websites, booking flows &amp; e-commerce</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Technical SEO, Core Web Vitals &amp; speed optimization</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>Broken site rescue, SSL/DNS fixes &amp; managed hosting</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+            <button type="button" onclick="openServiceModal('web')" class="w-full py-3 px-4 rounded-xl bg-slate-800/90 hover:bg-brand-cyan hover:text-brand-navy text-white font-semibold text-sm border border-slate-700 hover:border-brand-cyan transition-all">
+              View Web Packages &amp; Stack
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Transparent 3-Tier Pricing & Care Plan Section -->
+  <section id="pricing" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-semibold">Clear Pricing</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+          Flexible One-Time Fixes or Proactive Care
+        </h2>
+        <p class="text-slate-300 mt-3 text-base sm:text-lg">
+          Switch between pay-as-you-go bench services and ongoing monthly protection for your business devices and website.
+        </p>
+
+        <!-- Interactive Billing Mode Toggle -->
+        <div class="mt-8 inline-flex items-center p-1.5 rounded-2xl bg-brand-card border border-slate-700/80 shadow-inner" role="group" aria-label="Pricing Mode Toggle">
+          <button id="btnOneTime" type="button" onclick="switchPricing('onetime')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy shadow">
+            One-Time Repair &amp; Builds
+          </button>
+          <button id="btnMonthly" type="button" onclick="switchPricing('monthly')" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:text-white transition-all">
+            Monthly Managed Care
+          </button>
+        </div>
+      </div>
+
+      <!-- Pricing Cards Container -->
+      <div id="pricingGrid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <!-- Populated dynamically via JS for snappy state updates -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us: Hardware-to-Cloud Advantage -->
+  <section id="why-us" class="py-20 bg-brand-slate/60 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Image: Circuit Board / Hardware Precision -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-brand-card">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="Precision microchip and circuit board hardware engineering"
+              class="w-full h-[380px] object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-[380px] bg-gradient-to-br from-brand-card to-brand-navy flex items-center justify-center p-8 text-center">
+              <p class="font-mono text-brand-cyan">SILICON-LEVEL DIAGNOSTICS // CLOUD ARCHITECTURE</p>
+            </div>
+            <div class="p-5 bg-brand-navy/95 border-t border-slate-800 flex items-center justify-between">
+              <div>
+                <p class="text-sm font-bold text-white">No Finger-Pointing Between Vendors</p>
+                <p class="text-xs text-slate-400">One accountable Las Vegas engineering team for hardware, network &amp; web.</p>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-brand-cyan/15 text-brand-cyan font-mono text-xs font-semibold">
+                NV Local
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content: Value Pillars -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs font-mono uppercase tracking-widest text-brand-teal font-semibold">The TecHealth Advantage</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+            Why Las Vegas Businesses &amp; Makers Trust TecHealth Stop
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            Most repair shops don't understand cloud infrastructure, and most web agencies can't diagnose a failing controller board or office router. We bridge both worlds.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="p-4 rounded-xl bg-brand-card border border-slate-800 flex gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0 font-mono font-bold">
+                01
+              </div>
+              <div>
+                <h3 class="font-bold text-white text-base">Root-Cause Diagnostics, Never Guesswork</h3>
+                <p class="text-sm text-slate-300 mt-1">
+                  Whether tracing a voltage drop on a laptop or robot PCB or profiling slow database queries on your website, we fix the true source.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-brand-card border border-slate-800 flex gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-teal/15 text-brand-teal flex items-center justify-center shrink-0 font-mono font-bold">
+                02
+              </div>
+              <div>
+                <h3 class="font-bold text-white text-base">Robotics &amp; Automation Ready</h3>
+                <p class="text-sm text-slate-300 mt-1">
+                  Beyond standard PCs and Macs, our bench services delivery/hospitality robots, Raspberry Pi/Jetson edge nodes, sensors, and custom rigs.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-brand-card border border-slate-800 flex gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0 font-mono font-bold">
+                03
+              </div>
+              <div>
+                <h3 class="font-bold text-white text-base">Plain-English Communication &amp; Fast Turnaround</h3>
+                <p class="text-sm text-slate-300 mt-1">
+                  You get an itemized digital diagnostic report and exact approval quote before we turn a single screw or push a line of code.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Service Intake & Quote Estimator -->
+  <section id="estimator" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-mono uppercase tracking-widest text-brand-cyan font-semibold">Interactive Intake</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+          Instant Service &amp; Project Quote Estimator
+        </h2>
+        <p class="text-slate-300 mt-3 text-base">
+          Select your service category, urgency, and scope below to see an instant estimated price range and turnaround window, then submit your ticket directly to our Las Vegas bench.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Interactive Form -->
+        <form id="intakeForm" class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-brand-card border border-slate-800 shadow-xl space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="clientName" class="block text-sm font-medium text-slate-200 mb-1.5">Full Name *</label>
+              <input id="clientName" name="clientName" type="text" required placeholder="Alex Rivera" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-brand-cyan" />
+            </div>
+            <div>
+              <label for="clientEmail" class="block text-sm font-medium text-slate-200 mb-1.5">Email Address *</label>
+              <input id="clientEmail" name="clientEmail" type="email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-brand-cyan" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="clientPhone" class="block text-sm font-medium text-slate-200 mb-1.5">Phone Number (Las Vegas / NV)</label>
+              <input id="clientPhone" name="clientPhone" type="tel" placeholder="(702) 555-0194" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-brand-cyan" />
+            </div>
+            <div>
+              <label for="serviceCategory" class="block text-sm font-medium text-slate-200 mb-1.5">Primary Service Category *</label>
+              <select id="serviceCategory" name="serviceCategory" onchange="updateEstimate()" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white focus:outline-none focus:border-brand-cyan">
+                <option value="pc_repair">Computer / Laptop / Desktop Repair</option>
+                <option value="robotics">Robotics / Embedded Hardware Repair</option>
+                <option value="it_support">IT &amp; Network Tech Support</option>
+                <option value="web_new">New Custom Website Build</option>
+                <option value="web_fix">Website Fix, Speed &amp; SEO Audit</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="scopeTier" class="block text-sm font-medium text-slate-200 mb-1.5">Project / Issue Complexity</label>
+              <select id="scopeTier" name="scopeTier" onchange="updateEstimate()" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white focus:outline-none focus:border-brand-cyan">
+                <option value="standard">Standard (Diagnostic / Single Issue / 1–3 Page Site)</option>
+                <option value="advanced">Advanced (Component Swap / Multi-System / 5–8 Page Site)</option>
+                <option value="complex">Enterprise / Custom Build (Full Fleet / Robotics Overhaul / E-Commerce)</option>
+              </select>
+            </div>
+            <div>
+              <label for="urgencyLevel" class="block text-sm font-medium text-slate-200 mb-1.5">Turnaround Priority</label>
+              <select id="urgencyLevel" name="urgencyLevel" onchange="updateEstimate()" class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white focus:outline-none focus:border-brand-cyan">
+                <option value="normal">Standard Queue (24–48 Hr Bench / Standard Build)</option>
+                <option value="rush">Priority Rush (+25% • Same-Day Dispatch / Express)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="issueDetails" class="block text-sm font-medium text-slate-200 mb-1.5">Device Model, Symptoms, or Website Goals *</label>
+            <textarea id="issueDetails" name="issueDetails" rows="3" required placeholder="Tell us what's happening (e.g., Dell XPS won't power on, delivery robot LiDAR error, or need a 5-page service website with booking)..." class="w-full px-4 py-3 rounded-xl bg-brand-navy border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-brand-cyan"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy font-extrabold text-base shadow-lg shadow-brand-cyan/25 hover:brightness-110 transition-all">
+            Submit Service Ticket &amp; Lock Estimate
+          </button>
+        </form>
+
+        <!-- Right: Live Dynamic Estimate Card & Confirmation Box -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-brand-card to-brand-navy border border-brand-cyan/40 shadow-xl">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+              <span class="text-xs font-mono uppercase tracking-wider text-brand-cyan">Live Estimate Preview</span>
+              <span id="estimateBadge" class="px-2.5 py-1 rounded-md bg-brand-teal/20 text-brand-teal text-xs font-mono font-semibold">
+                Standard Queue
+              </span>
+            </div>
+
+            <div class="py-6">
+              <p class="text-sm text-slate-400">Estimated Investment Range</p>
+              <p id="estimatePrice" class="text-4xl sm:text-5xl font-extrabold text-white mt-1 tracking-tight">
+                $79 – $149
+              </p>
+              <p id="estimateNote" class="text-xs text-slate-400 mt-2">
+                Includes full bench diagnostic fee (credited toward approved repair).
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-4 border-t border-slate-800 text-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Selected Track:</span>
+                <span id="estimateTrackLabel" class="font-semibold text-white">Computer / Laptop Repair</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Est. Turnaround:</span>
+                <span id="estimateTurnaround" class="font-mono text-brand-cyan font-semibold">24 – 48 Hours</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Service Area:</span>
+                <span class="text-slate-200">Las Vegas Valley &amp; Remote</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Submission Confirmation Box (Hidden until submit) -->
+          <div id="confirmationBox" class="hidden p-6 rounded-2xl bg-teal-950/70 border border-brand-teal text-slate-100 shadow-lg space-y-3" role="status" aria-live="polite">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-brand-teal text-brand-navy flex items-center justify-center font-bold shrink-0">
+                ✓
+              </div>
+              <div>
+                <h3 class="font-bold text-white text-base">Ticket Logged — Ref #<span id="ticketRef">THS-8421</span></h3>
+                <p class="text-xs text-teal-200">We've queued your estimate for <span id="confirmName" class="font-semibold"></span>.</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-200 leading-relaxed">
+              A TecHealth Stop technician will follow up at <span id="confirmEmail" class="font-mono text-brand-cyan"></span> within 2 business hours with next steps.
+            </p>
+            <div class="pt-1 flex items-center gap-3">
+              <button type="button" onclick="copyTicketSummary()" class="px-4 py-2 rounded-lg bg-brand-navy/90 hover:bg-brand-navy border border-teal-600/60 text-xs font-mono text-brand-cyan transition-colors">
+                Copy Ticket Summary
+              </button>
+              <span id="copyFeedback" class="text-xs text-teal-300 hidden">Copied to clipboard!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-navy border-t border-slate-800/90 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-slate-800/80">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-cyan to-brand-teal flex items-center justify-center">
+              <svg class="w-5 h-5 text-brand-navy" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-7 4 14 3-7h4" />
+              </svg>
+            </div>
+            <span class="text-lg font-extrabold text-white">Tec<span class="text-brand-cyan">Health</span> Stop</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Las Vegas's full-stack technology partner—delivering rapid IT support, computer &amp; robotics hardware repair, and custom high-performance websites.
+          </p>
+          <p class="text-xs font-mono text-slate-500">
+            Las Vegas • Sunrise Manor • Henderson, NV | support@techealthstop.com
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Services</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#services" class="hover:text-brand-cyan transition-colors">IT &amp; Help Desk Support</a></li>
+            <li><a href="#services" class="hover:text-brand-cyan transition-colors">PC &amp; Laptop Bench Repair</a></li>
+            <li><a href="#services" class="hover:text-brand-cyan transition-colors">Robotics &amp; Sensor Diagnostics</a></li>
+            <li><a href="#services" class="hover:text-brand-cyan transition-colors">Custom Website Development</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Operations</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Mon – Sat: 8:00 AM – 7:00 PM PST</li>
+            <li>Emergency SLA: 24/7 Managed Clients</li>
+            <li><a href="#estimator" class="text-brand-cyan hover:underline">Open a Repair or Web Ticket →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 TecHealth Stop (techealthstop.com). All rights reserved.</p>
+        <p>Photography via Unsplash Open-Source Contributors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Service Detail Modal -->
+  <div id="serviceModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-xl rounded-2xl bg-brand-card border border-slate-700 p-6 sm:p-8 shadow-2xl space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalTag" class="text-xs font-mono uppercase tracking-wider text-brand-cyan">Service Specs</span>
+          <h3 id="modalTitle" class="text-2xl font-extrabold text-white mt-1">Service Title</h3>
+        </div>
+        <button type="button" onclick="closeServiceModal()" aria-label="Close modal" class="p-2 rounded-xl bg-slate-800 text-slate-300 hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="modalDescription" class="text-sm text-slate-300 leading-relaxed"></p>
+
+      <div class="p-4 rounded-xl bg-brand-navy border border-slate-800 space-y-2">
+        <p class="text-xs font-mono uppercase text-brand-teal font-semibold">Included Deliverables &amp; Diagnostics</p>
+        <ul id="modalBullets" class="space-y-2 text-sm text-slate-200"></ul>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+        <span id="modalStartingPrice" class="text-sm font-mono text-slate-300"></span>
+        <button id="modalActionBtn" type="button" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy font-bold text-sm hover:brightness-110 transition-all">
+          Estimate This Service
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application JavaScript -->
+  <script>
+    // Mobile Menu Toggle Logic
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Pricing Plans Data (One-Time vs Monthly Managed Care)
+    const pricingData = {
+      onetime: [
+        {
+          name: 'Bench Diagnostic & Tune-Up',
+          price: '$69',
+          unit: 'flat diagnostic',
+          desc: 'Complete hardware stress-test, OS cleanup, and itemized repair quote—waived when you approve any repair.',
+          features: [
+            '24-hour laptop, desktop, or robot bench inspection',
+            'Thermal, battery, storage & memory health check',
+            'Malware scan & startup optimization',
+            'Upfront parts & labor quote before work begins'
+          ],
+          cta: 'Book Diagnostic',
+          category: 'pc_repair',
+          featured: false
+        },
+        {
+          name: 'Hardware & Robotics Repair',
+          price: '$149+',
+          unit: 'labor + parts',
+          desc: 'Precision component replacement, board-level repair, custom PC assembly, or robotics actuator/sensor service.',
+          features: [
+            'Screens, ports, motherboards & cooling systems',
+            'Robotics motors, LiDAR, wiring & controller flashing',
+            '90-day warranty on parts & workmanship',
+            'Same-day rush option available in Las Vegas'
+          ],
+          cta: 'Start Hardware Repair',
+          category: 'robotics',
+          featured: true
+        },
+        {
+          name: 'Custom Business Website',
+          price: '$899+',
+          unit: 'turnkey build',
+          desc: 'Mobile-first, SEO-engineered business website built to load fast and capture local Las Vegas leads.',
+          features: [
+            'Custom responsive design & interactive quote forms',
+            'Local Las Vegas SEO & Google Business integration',
+            'SSL security, speed optimization & analytics',
+            'Full ownership of code, domain & hosting'
+          ],
+          cta: 'Request Web Quote',
+          category: 'web_new',
+          featured: false
+        }
+      ],
+      monthly: [
+        {
+          name: 'Site & Cloud Health Care',
+          price: '$99',
+          unit: '/ month',
+          desc: 'Keep your business website fast, backed up, secure, and updated without hiring an in-house developer.',
+          features: [
+            '24/7 uptime monitoring & daily cloud backups',
+            'Plugin, security & SSL certificate management',
+            'Up to 2 hours/mo of content & layout updates',
+            'Monthly Core Web Vitals & SEO health report'
+          ],
+          cta: 'Select Web Care',
+          category: 'web_fix',
+          featured: false
+        },
+        {
+          name: 'Small Business IT + Web Shield',
+          price: '$299',
+          unit: '/ month',
+          desc: 'All-in-one managed IT help desk, workstation health monitoring, and website care for up to 5 team members.',
+          features: [
+            'Unlimited remote IT & network troubleshooting',
+            'Quarterly preventive hardware & thermal checkups',
+            'Full website hosting, security & content updates',
+            'Priority 4-hour Las Vegas on-site dispatch SLA'
+          ],
+          cta: 'Start Managed Plan',
+          category: 'it_support',
+          featured: true
+        },
+        {
+          name: 'Commercial Fleet & Robotics SLA',
+          price: '$649',
+          unit: '/ month',
+          desc: 'Dedicated preventative maintenance and rapid parts/repair coverage for offices and automated hardware fleets.',
+          features: [
+            'Scheduled on-site hardware & robotics inspections',
+            'Firmware updates, sensor calibration & spares management',
+            'Custom web dashboard & API integration support',
+            'Dedicated senior engineer & 24/7 emergency line'
+          ],
+          cta: 'Request Fleet SLA',
+          category: 'robotics',
+          featured: false
+        }
+      ]
+    };
+
+    function switchPricing(mode) {
+      const btnOneTime = document.getElementById('btnOneTime');
+      const btnMonthly = document.getElementById('btnMonthly');
+      const grid = document.getElementById('pricingGrid');
+
+      if (mode === 'onetime') {
+        btnOneTime.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy shadow';
+        btnMonthly.className = 'px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:text-white transition-all';
+      } else {
+        btnMonthly.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy shadow';
+        btnOneTime.className = 'px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:text-white transition-all';
+      }
+
+      grid.innerHTML = pricingData[mode].map(plan => `
+        <div class="rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-all ${
+          plan.featured
+            ? 'bg-gradient-to-b from-slate-800/95 to-brand-card border-2 border-brand-cyan shadow-2xl shadow-brand-cyan/15 relative'
+            : 'bg-brand-card border border-slate-800'
+        }">
+          <div>
+            ${plan.featured ? '<span class="inline-block px-3 py-1 rounded-full bg-brand-cyan/20 text-brand-cyan font-mono text-xs font-bold mb-3">MOST POPULAR</span>' : ''}
+            <h3 class="text-xl font-bold text-white">${plan.name}</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-4xl font-extrabold text-white">${plan.price}</span>
+              <span class="text-sm font-mono text-slate-400">${plan.unit}</span>
+            </div>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">${plan.desc}</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-200 border-t border-slate-800 pt-5">
+              ${plan.features.map(f => `
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-teal font-bold">✓</span>
+                  <span>${f}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          <div class="mt-8">
+            <a href="#estimator" onclick="selectPlanCategory('${plan.category}')" class="block w-full text-center py-3.5 px-5 rounded-xl font-bold text-sm transition-all ${
+              plan.featured
+                ? 'bg-gradient-to-r from-brand-cyan to-brand-teal text-brand-navy hover:brightness-110 shadow-lg shadow-brand-cyan/20'
+                : 'bg-slate-800 hover:bg-slate-700 text-white border border-slate-700'
+            }">
+              ${plan.cta}
+            </a>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Initialize pricing grid on load
+    switchPricing('onetime');
+
+    // Service Detail Modal Data & Controls
+    const modalContent = {
+      support: {
+        tag: '01 // IT & Tech Support',
+        title: 'Managed & On-Demand IT Support',
+        description: 'Fast, calm troubleshooting for home offices, retail shops, and growing teams across the Las Vegas Valley. Available remotely within 30 minutes or on-site at your location.',
+        bullets: [
+          'Windows, macOS & Linux troubleshooting, OS reinstalls & performance tuning',
+          'Business Wi-Fi mesh design, firewall configuration & VPN setup',
+          'Microsoft 365 / Google Workspace email migration & SPF/DKIM setup',
+          'Automated local + encrypted cloud backup deployment'
+        ],
+        price: 'Starting at $69 Diagnostic / $85/hr On-Site',
+        category: 'it_support'
+      },
+      hardware: {
+        tag: '02 // Hardware & Robotics Engineering',
+        title: 'Computer, Laptop & Robotics Bench Repair',
+        description: 'From cracked laptop displays and custom liquid-cooled workstations to commercial delivery robots and embedded sensor boards, our lab tests down to the component level.',
+        bullets: [
+          'Laptop screen, battery, keyboard, hinge & USB-C/DC jack replacement',
+          'Desktop GPU/CPU upgrades, custom builds & thermal diagnostics',
+          'Robotics servo/actuator repair, LiDAR/camera calibration & wiring harnesses',
+          'Microcontroller & edge compute diagnostics (Raspberry Pi, Jetson, Arduino)'
+        ],
+        price: 'Starting at $69 Bench Diagnostic (Waived w/ Repair)',
+        category: 'robotics'
+      },
+      web: {
+        tag: '03 // Custom Web Engineering',
+        title: 'High-Performance Website Development & Rescue',
+        description: 'We architect modern, responsive websites built for speed, search visibility, and lead generation—or rescue slow, hacked, or outdated existing websites.',
+        bullets: [
+          'Custom HTML/Tailwind, React, or WordPress business sites & landing pages',
+          'Interactive quote calculators, appointment booking & Stripe checkout',
+          'Local Las Vegas SEO schema, speed tuning & mobile responsiveness',
+          'Malware cleanup, broken DNS/SSL repair & managed cloud hosting'
+        ],
+        price: 'Fixes from $149 • Custom Sites from $899',
+        category: 'web_new'
+      }
+    };
+
+    function openServiceModal(key) {
+      const data = modalContent[key];
+      if (!data) return;
+
+      document.getElementById('modalTag').textContent = data.tag;
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalDescription').textContent = data.description;
+      document.getElementById('modalStartingPrice').textContent = data.price;
+      document.getElementById('modalBullets').innerHTML = data.bullets
+        .map(b => `<li class="flex items-start gap-2"><span class="text-brand-cyan font-bold">›</span><span>${b}</span></li>`)
+        .join('');
+
+      const actionBtn = document.getElementById('modalActionBtn');
+      actionBtn.onclick = () => {
+        closeServiceModal();
+        selectPlanCategory(data.category);
+        document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      const modal = document.getElementById('serviceModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeServiceModal() {
+      const modal = document.getElementById('serviceModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking outside dialog card
+    document.getElementById('serviceModal').addEventListener('click', (e) => {
+      if (e.target.id === 'serviceModal') {
+        closeServiceModal();
+      }
+    });
+
+    // Preset Estimator from Hero Buttons or Pricing Cards
+    function presetEstimator(type) {
+      const select = document.getElementById('serviceCategory');
+      select.value = type === 'web' ? 'web_new' : 'pc_repair';
+      updateEstimate();
+    }
+
+    function selectPlanCategory(categoryValue) {
+      const select = document.getElementById('serviceCategory');
+      select.value = categoryValue;
+      updateEstimate();
+    }
+
+    // Live Quote Estimator Calculation Logic
+    const estimateMatrix = {
+      pc_repair: {
+        label: 'Computer / Laptop Repair',
+        standard: [79, 169, '24 – 48 Hours'],
+        advanced: [169, 349, '1 – 3 Business Days'],
+        complex: [349, 699, '2 – 4 Business Days'],
+        note: 'Includes $69 diagnostic fee (100% credited toward approved repair).'
+      },
+      robotics: {
+        label: 'Robotics / Embedded Hardware',
+        standard: [119, 249, '24 – 48 Hours'],
+        advanced: [249, 549, '2 – 4 Business Days'],
+        complex: [549, 1250, '3 – 7 Business Days'],
+        note: 'Covers sensor/actuator diagnostics, firmware & component labor.'
+      },
+      it_support: {
+        label: 'IT & Network Tech Support',
+        standard: [85, 170, 'Same-Day Remote / 24h On-Site'],
+        advanced: [170, 380, '1 – 2 Business Days'],
+        complex: [380, 850, '2 – 3 Business Days'],
+        note: 'Available remotely across NV or on-site in the Las Vegas Valley.'
+      },
+      web_new: {
+        label: 'New Custom Website Build',
+        standard: [899, 1450, '5 – 7 Business Days'],
+        advanced: [1450, 2600, '1 – 2 Weeks'],
+        complex: [2600, 4800, '2 – 4 Weeks'],
+        note: 'Includes responsive UI, technical SEO, SSL & full code ownership.'
+      },
+      web_fix: {
+        label: 'Website Fix, Speed & SEO',
+        standard: [149, 299, '24 – 48 Hours'],
+        advanced: [299, 599, '2 – 4 Business Days'],
+        complex: [599, 1100, '4 – 6 Business Days'],
+        note: 'Covers bug resolution, Core Web Vitals speed tuning & security hardening.'
+      }
+    };
+
+    function updateEstimate() {
+      const cat = document.getElementById('serviceCategory').value;
+      const scope = document.getElementById('scopeTier').value;
+      const urgency = document.getElementById('urgencyLevel').value;
+
+      const config = estimateMatrix[cat];
+      let [low, high, turnaround] = config[scope];
+
+      if (urgency === 'rush') {
+        low = Math.round(low * 1.25);
+        high = Math.round(high * 1.25);
+        turnaround = 'Priority Express (' + turnaround + ')';
+        document.getElementById('estimateBadge').textContent = 'Priority Rush (+25%)';
+        document.getElementById('estimateBadge').className = 'px-2.5 py-1 rounded-md bg-amber-500/20 text-amber-300 text-xs font-mono font-semibold';
+      } else {
+        document.getElementById('estimateBadge').textContent = 'Standard Queue';
+        document.getElementById('estimateBadge').className = 'px-2.5 py-1 rounded-md bg-brand-teal/20 text-brand-teal text-xs font-mono font-semibold';
+      }
+
+      document.getElementById('estimatePrice').textContent = `$${low.toLocaleString()} – $${high.toLocaleString()}`;
+      document.getElementById('estimateTrackLabel').textContent = config.label;
+      document.getElementById('estimateTurnaround').textContent = turnaround;
+      document.getElementById('estimateNote').textContent = config.note;
+    }
+
+    // Handle Form Submission Cleanly (No alert() calls)
+    let latestTicketSummary = '';
+
+    document.getElementById('intakeForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('clientName').value.trim();
+      const email = document.getElementById('clientEmail').value.trim();
+      const track = document.getElementById('estimateTrackLabel').textContent;
+      const price = document.getElementById('estimatePrice').textContent;
+      const turnaround = document.getElementById('estimateTurnaround').textContent;
+      const details = document.getElementById('issueDetails').value.trim();
+
+      const randomId = 'THS-' + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById('ticketRef').textContent = randomId;
+      document.getElementById('confirmName').textContent = name;
+      document.getElementById('confirmEmail').textContent = email;
+
+      latestTicketSummary = `TecHealth Stop Ticket ${randomId} | Client: ${name} (${email}) | Track: ${track} | Est: ${price} (${turnaround}) | Notes: ${details}`;
+
+      const confirmBox = document.getElementById('confirmationBox');
+      confirmBox.classList.remove('hidden');
+      confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    // Clipboard Copy Helper using execCommand for iframe compatibility
+    function copyTicketSummary() {
+      if (!latestTicketSummary) return;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = latestTicketSummary;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const feedback = document.getElementById('copyFeedback');
+        feedback.classList.remove('hidden');
+        setTimeout(() => feedback.classList.add('hidden'), 2500);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Initialize default estimate on load
+    updateEstimate();
+  </script>
+</body>
+</html>
